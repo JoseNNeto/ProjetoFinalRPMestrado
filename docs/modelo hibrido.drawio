@@ -110,7 +110,7 @@
         <mxCell id="Ig5T0SsBP9M3f4m8YebD-64" edge="1" parent="1" source="Ig5T0SsBP9M3f4m8YebD-58" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="Ig5T0SsBP9M3f4m8YebD-61">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="Ig5T0SsBP9M3f4m8YebD-58" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Regsitro novo" vertex="1">
+        <mxCell id="Ig5T0SsBP9M3f4m8YebD-58" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Registro novo" vertex="1">
           <mxGeometry height="60" width="120" x="-584" y="528.5" as="geometry" />
         </mxCell>
         <mxCell id="Ig5T0SsBP9M3f4m8YebD-66" edge="1" parent="1" source="Ig5T0SsBP9M3f4m8YebD-59" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="Ig5T0SsBP9M3f4m8YebD-65" value="">
