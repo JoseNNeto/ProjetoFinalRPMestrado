@@ -32,7 +32,7 @@ Para garantir diversidade de domínios (finanças, saúde, sinais biomédicos, i
 | **06** | Sloan Digital Sky Survey DR16 | Astronomia | 20.000 *(amostra)* | Multiclasse (3) | `class` | Remover IDs de placa/fibra; subamostrar (70k) |
 | **07** | AI4I 2020 Maintenance | Indústria / Sensores | 10.000 | Binária | `Machine failure` | **Dropar** `UDI`, `Product ID` e `TWF, HDF, PWF, OSF, RNF` |
 | **08** | Electrical Grid Stability | Energia / Sistemas | 10.000 | Binária | `stabf` | **Dropar** a coluna contínua `stab` (evitar leakage) |
-| **09** | Gender Recognition by Voice | Acústica / Sinais | 3.168 | Binária | `label` | Base completa |
+| **09** | Steel Plates Faults | Indústria / Metalurgia | 1.941 | Multiclasse (7) | `target` *(7 falhas)* | Remover `id`; unificar colunas one-hot em `target` |
 | **10** | Telco Customer Churn | Negócios / Telecom | 7.043 | Binária | `Churn` | **Dropar** `customerID`; converter `TotalCharges` para float |
 
 A base 04 utiliza `dataset/dry_bean.csv.gz`, cópia do ARFF oficial convertida para CSV. A UCI disponibiliza a [Dry Bean](https://doi.org/10.24432/C50S4B) sob licença CC BY 4.0. A preparação grava os novos metadados em `results/dataset_metadata_dry_bean.csv`.
@@ -67,7 +67,7 @@ Os 6 modelos cobrem diferentes paradigmas matemáticos de Reconhecimento de Padr
    - **Nível 1 (Meta-Learner):** Uma rede neural **MLP (`hidden_layer_sizes=(64,)`)** recebe o vetor $Z$ e aprende a fronteira de decisão final, ponderando dinamicamente qual especialista é mais confiável em cada região do espaço.
 6. **Híbrido (PSO Adaptativo):** Combina probabilidades de **SVM (RBF)**, **Random Forest** e **KNN** usando pesos por instância baseados na confiança de cada especialista. O PSO aprende os coeficientes a partir das probabilidades out-of-fold do treino externo.
 
-> **Nota para a Figura da Arquitetura (Slide 3):** Desenhe o fluxo da esquerda para a direita: `Dados Brutos` $\rightarrow$ `ColumnTransformer (Imputer + Scaler / OneHot)` $\rightarrow$ `Split Paralelo Nível 0 [SVM | Random Forest | KNN]` $\rightarrow$ `Vetor de Probabilidades Concatenado (Z)` $\rightarrow$ `Meta-Classificador Nível 1 (MLP)` $\rightarrow$ `Classe Predita`.
+> **Nota para a Figura da Arquitetura (Slide 3):** A figura editável está em [`docs/modelo hibrido.drawio`](docs/modelo%20hibrido.drawio) (exportada também em `.png` e `.svg`) com duas faixas: **Treinamento e otimização** (`Treino externo` $\rightarrow$ `Validação cruzada interna (3 folds)` $\rightarrow$ `[SVM | Random Forest | KNN]` $\rightarrow$ `Probabilidades OOF` $\rightarrow$ `Otimização por PSO (F1 Macro OOF)` $\rightarrow$ `Coeficientes aprendidos`) e **Inferência** (`Registro novo` $\rightarrow$ `[SVM | Random Forest | KNN]` $\rightarrow$ `Confiança por entropia` + `Pesos adaptativos` $\rightarrow$ `Fusão por média ponderada` $\rightarrow$ `argmax` $\rightarrow$ `Classe prevista`).
 
 ---
 
@@ -128,7 +128,9 @@ Como os desempenhos nas 10 bases não seguem distribuição normal nem possuem v
 │   ├── summary_table.csv   # Média ± Desvio Padrão e Rank Médio por base
 │   └── cd_diagram.png      # Gráfico de Diferença Crítica para os slides
 ├── docs/
-│   └── arquitetura_hibrido.drawio # Arquivo editável da figura exigida na apresentação
+│   ├── modelo hibrido.drawio        # Arquivo editável da figura exigida na apresentação (e .png/.svg)
+│   ├── README_MODELO_HIBRIDO.md     # Detalhamento matemático do Híbrido (PSO Adaptativo)
+│   └── README_PERGUNTAS_PROFESSOR.md# Perguntas e respostas para a apresentação oral
 └── README.md
 ```
 

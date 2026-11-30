@@ -58,3 +58,194 @@ dataset,model,fold,f1_macro,balanced_accuracy,fit_time
 03_flight_delay,KNN,2,0.55822,0.55464,0.0281
 03_flight_delay,Random Forest,2,0.562938,0.559631,0.346
 03_flight_delay,MLP,2,0.550279,0.552386,1.6476
+03_flight_delay,Hibrido (Stacking),2,0.522472,0.53683,131.9442
+03_flight_delay,SVM,3,0.491597,0.521141,69.3961
+03_flight_delay,KNN,3,0.553016,0.550183,0.0308
+03_flight_delay,Random Forest,3,0.565714,0.561292,0.3185
+03_flight_delay,MLP,3,0.569072,0.563797,1.8518
+03_flight_delay,Hibrido (Stacking),3,0.519119,0.534902,136.3257
+03_flight_delay,SVM,4,0.486005,0.518548,68.9951
+03_flight_delay,KNN,4,0.558716,0.554972,0.0298
+03_flight_delay,Random Forest,4,0.561223,0.558634,0.3343
+03_flight_delay,MLP,4,0.5312,0.541528,1.7588
+03_flight_delay,Hibrido (Stacking),4,0.533963,0.544011,118.6961
+03_flight_delay,SVM,5,0.484773,0.518035,66.9483
+03_flight_delay,KNN,5,0.545972,0.546119,0.029
+03_flight_delay,Random Forest,5,0.54363,0.547294,0.3354
+03_flight_delay,MLP,5,0.547278,0.550823,1.7098
+03_flight_delay,Hibrido (Stacking),5,0.546794,0.550647,116.5276
+04_emg_gesture,SVM,1,0.125587,0.138819,43.1656
+04_emg_gesture,KNN,1,0.217579,0.197786,0.024
+04_emg_gesture,Random Forest,1,0.237404,0.204343,0.2514
+04_emg_gesture,MLP,1,0.150917,0.15391,1.5714
+04_emg_gesture,Hibrido (Stacking),1,0.163672,0.163916,68.1707
+04_emg_gesture,SVM,2,0.117985,0.135034,46.4208
+04_emg_gesture,KNN,2,0.217624,0.199646,0.0241
+04_emg_gesture,Random Forest,2,0.217395,0.191612,0.2688
+04_emg_gesture,MLP,2,0.12836,0.141405,1.0237
+04_emg_gesture,Hibrido (Stacking),2,0.215798,0.192735,67.5232
+04_emg_gesture,SVM,3,0.124463,0.138518,43.7642
+04_emg_gesture,KNN,3,0.229857,0.208484,0.0248
+04_emg_gesture,Random Forest,3,0.236535,0.204011,0.2753
+04_emg_gesture,MLP,3,0.100633,0.125944,0.8357
+04_emg_gesture,Hibrido (Stacking),3,0.172699,0.168248,69.4547
+04_emg_gesture,SVM,4,0.119946,0.136,44.506
+04_emg_gesture,KNN,4,0.211477,0.192493,0.0232
+04_emg_gesture,Random Forest,4,0.25181,0.210848,0.2663
+04_emg_gesture,MLP,4,0.125047,0.139402,0.9708
+04_emg_gesture,Hibrido (Stacking),4,0.175368,0.168834,66.9194
+04_emg_gesture,SVM,5,0.114725,0.133042,45.8805
+04_emg_gesture,KNN,5,0.223193,0.201412,0.0242
+04_emg_gesture,Random Forest,5,0.257014,0.214894,0.2705
+04_emg_gesture,MLP,5,0.127374,0.140803,0.9924
+04_emg_gesture,Hibrido (Stacking),5,0.212415,0.191019,66.4664
+05_nasa_neo,SVM,1,0.580179,0.56227,12.3221
+05_nasa_neo,KNN,1,0.64311,0.623782,0.0146
+05_nasa_neo,Random Forest,1,0.675446,0.650486,0.2395
+05_nasa_neo,MLP,1,0.603704,0.578055,2.8161
+05_nasa_neo,Hibrido (Stacking),1,0.640349,0.610349,22.6179
+05_nasa_neo,SVM,2,0.555944,0.547421,12.4638
+05_nasa_neo,KNN,2,0.638673,0.618352,0.0162
+05_nasa_neo,Random Forest,2,0.666573,0.637688,0.2419
+05_nasa_neo,MLP,2,0.599769,0.576313,2.0138
+05_nasa_neo,Hibrido (Stacking),2,0.606237,0.580665,23.1786
+05_nasa_neo,SVM,3,0.561066,0.550506,12.8716
+05_nasa_neo,KNN,3,0.632602,0.614386,0.0181
+05_nasa_neo,Random Forest,3,0.675008,0.648691,0.2541
+05_nasa_neo,MLP,3,0.581462,0.563228,2.9338
+05_nasa_neo,Hibrido (Stacking),3,0.62299,0.593244,20.4446
+05_nasa_neo,SVM,4,0.575218,0.559208,12.9602
+05_nasa_neo,KNN,4,0.650961,0.632263,0.0173
+05_nasa_neo,Random Forest,4,0.690695,0.664009,0.2376
+05_nasa_neo,MLP,4,0.620189,0.590158,1.6565
+05_nasa_neo,Hibrido (Stacking),4,0.639987,0.605908,19.4273
+05_nasa_neo,SVM,5,0.573891,0.558372,12.6772
+05_nasa_neo,KNN,5,0.631106,0.612169,0.0189
+05_nasa_neo,Random Forest,5,0.692249,0.661291,0.2488
+05_nasa_neo,MLP,5,0.614074,0.585958,2.4182
+05_nasa_neo,Hibrido (Stacking),5,0.631483,0.59894,20.1943
+06_sdss_dr16,SVM,1,0.895149,0.876964,10.6218
+06_sdss_dr16,KNN,1,0.919196,0.900136,0.027
+06_sdss_dr16,Random Forest,1,0.963226,0.952075,0.3747
+06_sdss_dr16,MLP,1,0.959356,0.948784,5.8757
+06_sdss_dr16,Hibrido (Stacking),1,0.962981,0.954168,17.8715
+06_sdss_dr16,SVM,2,0.893694,0.875683,10.9646
+06_sdss_dr16,KNN,2,0.915288,0.892521,0.0204
+06_sdss_dr16,Random Forest,2,0.965828,0.950977,0.3054
+06_sdss_dr16,MLP,2,0.932334,0.908326,3.7112
+06_sdss_dr16,Hibrido (Stacking),2,0.964247,0.949146,17.4059
+06_sdss_dr16,SVM,3,0.894689,0.879256,10.2276
+06_sdss_dr16,KNN,3,0.918096,0.896059,0.0236
+06_sdss_dr16,Random Forest,3,0.966462,0.955724,0.2927
+06_sdss_dr16,MLP,3,0.93447,0.907204,2.8144
+06_sdss_dr16,Hibrido (Stacking),3,0.960445,0.948417,17.0045
+06_sdss_dr16,SVM,4,0.899391,0.883229,10.196
+06_sdss_dr16,KNN,4,0.922044,0.901225,0.0215
+06_sdss_dr16,Random Forest,4,0.96549,0.953207,0.2987
+06_sdss_dr16,MLP,4,0.93233,0.909214,1.5655
+06_sdss_dr16,Hibrido (Stacking),4,0.963958,0.954212,18.5843
+06_sdss_dr16,SVM,5,0.894658,0.876091,10.0992
+06_sdss_dr16,KNN,5,0.915999,0.895272,0.0222
+06_sdss_dr16,Random Forest,5,0.963543,0.957959,0.2908
+06_sdss_dr16,MLP,5,0.948116,0.929299,4.7579
+06_sdss_dr16,Hibrido (Stacking),5,0.961905,0.957184,16.7146
+07_ai4i_2020,SVM,1,0.693487,0.626607,0.6683
+07_ai4i_2020,KNN,1,0.741145,0.677552,0.0169
+07_ai4i_2020,Random Forest,1,0.828708,0.767363,0.1416
+07_ai4i_2020,MLP,1,0.7613,0.699682,0.9465
+07_ai4i_2020,Hibrido (Stacking),1,0.491482,0.5,1.2961
+07_ai4i_2020,SVM,2,0.691032,0.624741,0.6545
+07_ai4i_2020,KNN,2,0.71928,0.653377,0.0199
+07_ai4i_2020,Random Forest,2,0.841556,0.771541,0.1479
+07_ai4i_2020,MLP,2,0.839363,0.805718,2.3676
+07_ai4i_2020,Hibrido (Stacking),2,0.491353,0.5,1.2219
+07_ai4i_2020,SVM,3,0.68398,0.623965,0.6591
+07_ai4i_2020,KNN,3,0.672488,0.616353,0.0221
+07_ai4i_2020,Random Forest,3,0.838225,0.771282,0.2303
+07_ai4i_2020,MLP,3,0.781127,0.725612,1.2471
+07_ai4i_2020,Hibrido (Stacking),3,0.491353,0.5,1.3045
+07_ai4i_2020,SVM,4,0.738536,0.668341,0.6625
+07_ai4i_2020,KNN,4,0.748951,0.68253,0.016
+07_ai4i_2020,Random Forest,4,0.840193,0.792047,0.1412
+07_ai4i_2020,MLP,4,0.74804,0.695683,0.5634
+07_ai4i_2020,Hibrido (Stacking),4,0.491353,0.5,1.2746
+07_ai4i_2020,SVM,5,0.693487,0.625,0.6624
+07_ai4i_2020,KNN,5,0.741145,0.675177,0.0164
+07_ai4i_2020,Random Forest,5,0.808851,0.734777,0.1426
+07_ai4i_2020,MLP,5,0.791512,0.740059,1.0905
+07_ai4i_2020,Hibrido (Stacking),5,0.491353,0.5,1.2473
+08_electrical_grid,SVM,1,0.950056,0.948713,2.7879
+08_electrical_grid,KNN,1,0.832898,0.82047,0.0195
+08_electrical_grid,Random Forest,1,0.908688,0.904685,0.2026
+08_electrical_grid,MLP,1,0.955988,0.954219,1.1687
+08_electrical_grid,Hibrido (Stacking),1,0.952286,0.951476,4.602
+08_electrical_grid,SVM,2,0.952814,0.951867,2.7681
+08_electrical_grid,KNN,2,0.820405,0.809871,0.0173
+08_electrical_grid,Random Forest,2,0.903878,0.898264,0.2039
+08_electrical_grid,MLP,2,0.954287,0.951848,1.3862
+08_electrical_grid,Hibrido (Stacking),2,0.949484,0.943336,4.5681
+08_electrical_grid,SVM,3,0.950177,0.949908,2.7758
+08_electrical_grid,KNN,3,0.837674,0.826201,0.016
+08_electrical_grid,Random Forest,3,0.912203,0.906831,0.2012
+08_electrical_grid,MLP,3,0.954427,0.953342,1.4644
+08_electrical_grid,Hibrido (Stacking),3,0.951368,0.9472,4.6107
+08_electrical_grid,SVM,4,0.955795,0.952127,2.8618
+08_electrical_grid,KNN,4,0.848404,0.834728,0.0199
+08_electrical_grid,Random Forest,4,0.916672,0.909162,0.2021
+08_electrical_grid,MLP,4,0.962091,0.961815,1.689
+08_electrical_grid,Hibrido (Stacking),4,0.95515,0.95054,4.6766
+08_electrical_grid,SVM,5,0.955118,0.955526,2.7901
+08_electrical_grid,KNN,5,0.839958,0.831074,0.0183
+08_electrical_grid,Random Forest,5,0.911101,0.908045,0.2068
+08_electrical_grid,MLP,5,0.964279,0.964279,1.3728
+08_electrical_grid,Hibrido (Stacking),5,0.955672,0.956217,4.6983
+09_steel_plates_faults,SVM,1,0.762032,0.729075,0.2547
+09_steel_plates_faults,KNN,1,0.767951,0.769078,0.0053
+09_steel_plates_faults,Random Forest,1,0.778866,0.746231,0.1389
+09_steel_plates_faults,MLP,1,0.74851,0.712441,0.3044
+09_steel_plates_faults,Hibrido (Stacking),1,0.755523,0.720469,1.0106
+09_steel_plates_faults,SVM,2,0.752639,0.731193,0.4154
+09_steel_plates_faults,KNN,2,0.720657,0.721779,0.0061
+09_steel_plates_faults,Random Forest,2,0.800534,0.778082,0.2079
+09_steel_plates_faults,MLP,2,0.733794,0.716584,0.3065
+09_steel_plates_faults,Hibrido (Stacking),2,0.74928,0.718652,0.8257
+09_steel_plates_faults,SVM,3,0.760896,0.754713,0.2581
+09_steel_plates_faults,KNN,3,0.732759,0.740318,0.0058
+09_steel_plates_faults,Random Forest,3,0.800779,0.781648,0.1478
+09_steel_plates_faults,MLP,3,0.771518,0.787933,0.4152
+09_steel_plates_faults,Hibrido (Stacking),3,0.729007,0.687722,0.8242
+09_steel_plates_faults,SVM,4,0.775912,0.758979,0.2727
+09_steel_plates_faults,KNN,4,0.755063,0.77303,0.0058
+09_steel_plates_faults,Random Forest,4,0.797682,0.782224,0.1474
+09_steel_plates_faults,MLP,4,0.73556,0.729202,0.206
+09_steel_plates_faults,Hibrido (Stacking),4,0.503211,0.52438,0.7853
+09_steel_plates_faults,SVM,5,0.761245,0.747183,0.2663
+09_steel_plates_faults,KNN,5,0.734545,0.739071,0.0055
+09_steel_plates_faults,Random Forest,5,0.786696,0.770006,0.1444
+09_steel_plates_faults,MLP,5,0.747484,0.742319,0.2125
+09_steel_plates_faults,Hibrido (Stacking),5,0.713123,0.67321,1.201
+10_telco_churn,SVM,1,0.734565,0.719295,3.7127
+10_telco_churn,KNN,1,0.702215,0.699668,0.0275
+10_telco_churn,Random Forest,1,0.72809,0.715318,0.1701
+10_telco_churn,MLP,1,0.741163,0.727204,0.5236
+10_telco_churn,Hibrido (Stacking),1,0.73975,0.724272,5.7845
+10_telco_churn,SVM,2,0.708606,0.693669,3.6454
+10_telco_churn,KNN,2,0.698669,0.697994,0.024
+10_telco_churn,Random Forest,2,0.711386,0.699051,0.1845
+10_telco_churn,MLP,2,0.736691,0.726642,0.5084
+10_telco_churn,Hibrido (Stacking),2,0.72033,0.705331,5.809
+10_telco_churn,SVM,3,0.748376,0.726137,3.5781
+10_telco_churn,KNN,3,0.700243,0.698219,0.023
+10_telco_churn,Random Forest,3,0.714119,0.700983,0.1739
+10_telco_churn,MLP,3,0.728715,0.708421,0.6286
+10_telco_churn,Hibrido (Stacking),3,0.732613,0.715139,5.697
+10_telco_churn,SVM,4,0.676342,0.662038,3.2914
+10_telco_churn,KNN,4,0.672776,0.66962,0.0256
+10_telco_churn,Random Forest,4,0.685222,0.670564,0.1695
+10_telco_churn,MLP,4,0.692611,0.676252,0.5226
+10_telco_churn,Hibrido (Stacking),4,0.681736,0.666651,5.4158
+10_telco_churn,SVM,5,0.708774,0.692144,3.2851
+10_telco_churn,KNN,5,0.673365,0.670213,0.0278
+10_telco_churn,Random Forest,5,0.686662,0.674337,0.177
+10_telco_churn,MLP,5,0.70749,0.690437,0.4533
+10_telco_churn,Hibrido (Stacking),5,0.703441,0.686796,5.7484
